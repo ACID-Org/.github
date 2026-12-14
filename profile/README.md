@@ -6,7 +6,7 @@
 
 **Aprendemos juntos. Construímos juntos. Hackeamos juntos.**
 
-Uma comunidade dedicada ao aprendizado, pesquisa e desenvolvimento em cibersegurança.
+Uma iniciativa open source dedicada ao aprendizado, pesquisa e desenvolvimento em cibersegurança.
 
 </div>
 
@@ -28,24 +28,25 @@ Construir uma comunidade colaborativa onde pessoas possam aprender, pesquisar e 
 
 ## O que fazemos
 
-- 📚 Compartilhamos conhecimento
-- 🔬 Desenvolvemos pesquisas
-- 🛠 Criamos projetos Open Source
-- 🤝 Construímos uma comunidade colaborativa
+- Compartilhamos conhecimento
+- Desenvolvemos pesquisas
+- Criamos projetos Open Source
+- Construímos uma comunidade colaborativa
 
 ---
 
 ## Projetos
 
-Em breve você encontrará aqui:
+| Projeto | Status | Descrição |
+|---|---|---|
+| [security-tools](https://github.com/ACID-Org/security-tools) | Ativo | Ferramentas de segurança em C e Python, começando por um port scanner TCP |
+| [local-ai](https://github.com/ACID-Org/local-ai) | Em desenvolvimento | Assistente de IA local para tarefas de segurança, com Ollama e Docker |
+| [acid](https://github.com/ACID-Org/acid) | Ativo | Manifesto e guia de contribuição |
 
-- ACID Academy
-- ACID Labs
-- ACID Tools
-- ACID Research
-- Writeups
-- Cheatsheets
-- Conteúdo para iniciantes e profissionais
+### Próximos passos
+
+- Writeups de máquinas aposentadas do Hack The Box, em português
+- Resolução comentada do OWASP Juice Shop, em português
 
 ---
 
