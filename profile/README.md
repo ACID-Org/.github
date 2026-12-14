@@ -40,8 +40,11 @@ Construir uma comunidade colaborativa onde pessoas possam aprender, pesquisar e 
 | [security-tools](https://github.com/ACID-Org/security-tools) | Ativo | Ferramentas de segurança em C e Python, começando por um port scanner TCP |
 | [local-ai](https://github.com/ACID-Org/local-ai) | Em desenvolvimento | Assistente de IA local para tarefas de segurança, com Ollama e Docker |
 | [acid](https://github.com/ACID-Org/acid) | Ativo | Manifesto e guia de contribuição |
+| [writeups](https://github.com/ACID-Org/writeups) | Em desenvolvimento | Resoluções comentadas de laboratórios de segurança, em português |
 
 ### Próximos passos
+
+No repositório [writeups](https://github.com/ACID-Org/writeups):
 
 - Writeups de máquinas aposentadas do Hack The Box, em português
 - Resolução comentada do OWASP Juice Shop, em português
