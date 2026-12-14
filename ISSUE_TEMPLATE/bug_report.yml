@@ -1,0 +1,35 @@
+name: Relatar um bug
+description: Algo não funciona como deveria.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar a ACID. **Vulnerabilidades de segurança não devem ser relatadas aqui**: siga a política de segurança do repositório.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      description: Comandos, entradas e passos para chegar ao problema.
+      placeholder: |
+        1. Rodei `python3 port_scanner.py 127.0.0.1 -p 22`
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: saida
+    attributes:
+      label: Saída ou mensagem de erro
+      render: text
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: "Ex.: Fedora 41, Python 3.12, gcc 14"

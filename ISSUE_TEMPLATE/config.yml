@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reportar uma vulnerabilidade
+    url: https://github.com/ACID-Org/.github/blob/main/SECURITY.md
+    about: Não abra issue pública para falhas de segurança. Veja como reportar em privado.
+  - name: Guia de contribuição
+    url: https://github.com/ACID-Org/acid/blob/main/CONTRIBUTING.md
+    about: Como contribuir com os projetos da ACID.
