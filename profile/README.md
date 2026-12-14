@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ACID-Org/.github/main/profile/assets/banner.png" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
+<img src="https://raw.githubusercontent.com/ACID-Org/.github/main/profile/assets/banner-v2.png" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
 
 **Aprendemos juntos. Construímos juntos. Hackeamos juntos.**
 
