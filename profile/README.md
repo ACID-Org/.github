@@ -1,8 +1,6 @@
 <div align="center">
 
-# ACID
-
-### Assembleia de Cibersegurança e Inteligência Digital
+<img src="https://raw.githubusercontent.com/ACID-Org/.github/main/profile/assets/banner.png" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
 
 **Aprendemos juntos. Construímos juntos. Hackeamos juntos.**
 
